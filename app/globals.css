@@ -1,0 +1,23 @@
+.registration {
+  width: 350px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.registration form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.registration input,
+.registration select,
+.registration button {
+  padding: 10px;
+}
+
+.registration button {
+  background: black;
+  color: white;
+  cursor: pointer;
+}
